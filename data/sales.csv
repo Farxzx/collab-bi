@@ -1,0 +1,16 @@
+Order ID,Order Date,Category,Product,Sales,Profit
+1001,2026-01-05,Technology,Laptop,1200,250
+1002,2026-01-08,Furniture,Office Chair,350,80
+1003,2026-01-12,Office Supplies,Notebook,50,15
+1004,2026-01-15,Technology,Monitor,450,100
+1005,2026-01-20,Furniture,Desk,600,120
+1006,2026-02-02,Office Supplies,Printer Paper,80,25
+1007,2026-02-07,Technology,Keyboard,100,30
+1008,2026-02-11,Furniture,Bookshelf,300,70
+1009,2026-02-18,Office Supplies,Pens,40,12
+1010,2026-02-25,Technology,Tablet,700,180
+1011,2026-03-03,Furniture,Table,500,110
+1012,2026-03-10,Office Supplies,Stapler,35,10
+1013,2026-03-15,Technology,Headphones,150,45
+1014,2026-03-20,Furniture,Cabinet,400,90
+1015,2026-03-25,Office Supplies,Files,60,20
